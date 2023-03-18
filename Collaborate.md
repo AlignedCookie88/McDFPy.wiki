@@ -1,0 +1,1 @@
+To help collaborate on McDFPy, create a fork, make your changes, and submit a pull request for review. Just like any other GitHub repo.
