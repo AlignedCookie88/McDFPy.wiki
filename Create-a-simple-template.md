@@ -1,5 +1,3 @@
-# Create a simple template
-
 By following this guide you will be able to create a template that displays a join message.
 
     from mcdfpy.template import Template # Import the Template class
